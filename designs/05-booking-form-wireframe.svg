@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="774" viewBox="0 -22 1340 774">
+  <defs>
+    <filter id="shadow_rect_9" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_17" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_18" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_27" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_28" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_37" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+  </defs>
+  <rect x="0" y="-22" width="1340" height="774" fill="#F8FAFC" />
+  <g id="text_1">
+  </g>
+  <g id="rect_2">
+    <rect x="100" y="80" width="1200" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  </g>
+  <g id="circle_3">
+    <circle cx="300" cy="110" r="20" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.5" />
+  </g>
+  <g id="text_4">
+  </g>
+  <g id="circle_5">
+    <circle cx="700" cy="110" r="20" fill="#CBD5E1" stroke="#64748B" stroke-width="1.5" />
+  </g>
+  <g id="text_6">
+  </g>
+  <g id="circle_7">
+    <circle cx="1100" cy="110" r="20" fill="#CBD5E1" stroke="#64748B" stroke-width="1.5" />
+  </g>
+  <g id="text_8">
+  </g>
+  <g id="rect_9">
+    <rect x="100" y="200" width="380" height="450" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow_rect_9)" />
+  </g>
+  <g id="text_10">
+  </g>
+  <g id="text_11">
+  </g>
+  <g id="rect_12">
+    <rect x="130" y="305" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="text_13">
+  </g>
+  <g id="rect_14">
+    <rect x="130" y="395" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="text_15">
+  </g>
+  <g id="rect_16">
+    <rect x="130" y="485" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="rect_17">
+    <rect x="130" y="580" width="320" height="50" rx="8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_17)" />
+  </g>
+  <g id="rect_18">
+    <rect x="510" y="200" width="380" height="450" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow_rect_18)" />
+  </g>
+  <g id="text_19">
+  </g>
+  <g id="text_20">
+  </g>
+  <g id="rect_21">
+    <rect x="540" y="305" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="text_22">
+  </g>
+  <g id="rect_23">
+    <rect x="540" y="395" width="320" height="35" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2" />
+  </g>
+  <g id="rect_24">
+    <rect x="540" y="440" width="320" height="35" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2" />
+  </g>
+  <g id="rect_25">
+    <rect x="540" y="485" width="320" height="35" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="text_26">
+  </g>
+  <g id="rect_27">
+    <rect x="540" y="580" width="320" height="50" rx="8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_27)" />
+  </g>
+  <g id="rect_28">
+    <rect x="920" y="200" width="380" height="450" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow_rect_28)" />
+  </g>
+  <g id="text_29">
+  </g>
+  <g id="text_30">
+  </g>
+  <g id="rect_31">
+    <rect x="950" y="305" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="text_32">
+  </g>
+  <g id="rect_33">
+    <rect x="950" y="395" width="320" height="40" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+  <g id="rect_34">
+    <rect x="950" y="450" width="320" height="35" rx="6" fill="#D1FAE5" stroke="#065F46" stroke-width="1.5" />
+  </g>
+  <g id="text_35">
+  </g>
+  <g id="text_36">
+  </g>
+  <g id="rect_37">
+    <rect x="950" y="580" width="320" height="50" rx="8" fill="#10B981" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_37)" />
+  </g>
+  <g id="text_38">
+  </g>
+  <g class="flowing-arrow">
+    <line x1="320" y1="110" x2="674.4" y2="110" stroke="#CBD5E1" stroke-width="2" />
+    <polygon points="680,110 673.25,114.29 673.25,105.71" fill="#CBD5E1" />
+  </g>
+  <g class="flowing-arrow">
+    <line x1="720" y1="110" x2="1074.4" y2="110" stroke="#CBD5E1" stroke-width="2" />
+    <polygon points="1080,110 1073.25,114.29 1073.25,105.71" fill="#CBD5E1" />
+  </g>
+  <text x="550" y="30" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="20" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Booking Form — 3 Step Process</tspan></text>
+  <text x="300" y="110" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="normal" fill="#FFFFFF">1</text>
+  <text x="265" y="145" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#4F46E5">Personal Info</text>
+  <text x="700" y="110" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="normal" fill="#64748B">2</text>
+  <text x="655" y="145" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#64748B">Select Services</text>
+  <text x="1100" y="110" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="normal" fill="#64748B">3</text>
+  <text x="1060" y="145" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#64748B">Date &amp; Time</text>
+  <text x="130" y="230" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="16" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Step 1: Personal Information</tspan></text>
+  <text x="130" y="280" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Nama Lengkap *</text>
+  <text x="290" y="325" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#94A3B8">Masukkan nama...</text>
+  <text x="130" y="370" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">No. HP *</text>
+  <text x="290" y="415" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#94A3B8">08xx-xxxx-xxxx</text>
+  <text x="130" y="460" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Email *</text>
+  <text x="290" y="505" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#94A3B8">nama@email.com</text>
+  <text x="290" y="605" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="13" font-weight="normal" fill="#FFFFFF">Next: Select Services →</text>
+  <text x="540" y="230" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="16" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Step 2: Select Barber &amp; Services</tspan></text>
+  <text x="540" y="280" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Pilih Barber</text>
+  <text x="700" y="325" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#1E293B">🧑 Raka (Spesialis: Modern cut) ▼</text>
+  <text x="540" y="370" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Pilih Layanan (bisa lebih dari 1)</text>
+  <text x="700" y="412.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#4F46E5">☑ Haircut — Rp 50,000</text>
+  <text x="700" y="457.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#4F46E5">☑ Beard Trim — Rp 20,000</text>
+  <text x="700" y="502.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#64748B">☐ Hair Coloring — Rp 150,000</text>
+  <text x="540" y="540" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="bold" fill="#10B981"><tspan font-weight="bold">Total: Rp 70,000</tspan></text>
+  <text x="700" y="605" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="13" font-weight="normal" fill="#FFFFFF">Next: Choose Date &amp; Time →</text>
+  <text x="950" y="230" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="16" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Step 3: Date &amp; Time</tspan></text>
+  <text x="950" y="280" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Pilih Tanggal</text>
+  <text x="1110" y="325" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#1E293B">📅 2027-01-15</text>
+  <text x="950" y="370" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#475569">Pilih Waktu</text>
+  <text x="1110" y="415" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#1E293B">🕒 14:00</text>
+  <text x="1110" y="467.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#065F46">✓ Waktu tersedia</text>
+  <text x="950" y="505" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Ringkasan Booking:</tspan></text>
+  <text x="950" y="530" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="10" font-weight="normal" fill="#64748B">Barber: Raka
+Layanan: Haircut + Beard
+Total: Rp 70,000
+Waktu: 15 Jan 2027, 14:00</text>
+  <text x="1110" y="605" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="13" font-weight="normal" fill="#FFFFFF">Confirm Booking ✓</text>
+  <text x="100" y="700" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="10" font-weight="normal" fill="#94A3B8">* Multi-step form dengan real-time validation &amp; availability check
+* Design mengikuti referensi modern dengan glassmorphism effect</text>
+</svg>

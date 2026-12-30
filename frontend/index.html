@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional barbershop with modern techniques - Book your appointment online" />
+    <title>Barbershop - Style Meets Precision</title>
+    <!-- Self-hosted fonts with preload for critical weights -->
+    <link rel="preload" href="/fonts/inter.css" as="style">
+    <link rel="stylesheet" href="/fonts/inter.css">
+    <!-- Critical font weights used above the fold (body + hero heading) -->
+    <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- LCP hero image -->
+    <link rel="preload" as="image" href="/images/barber-hero.webp" type="image/webp" fetchpriority="high">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="1540" viewBox="20 30 1150 1540">
+  <defs>
+    <radialGradient id="sphereGrad_sphere_5" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.6)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+    </radialGradient>
+    <filter id="shadow_rect_6" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_13" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_14" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_15" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_16" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_18" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_19" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_20" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+    <filter id="shadow_rect_27" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+    </filter>
+  </defs>
+  <rect x="20" y="30" width="1150" height="1540" fill="#FFFFFF" />
+  <g id="rect_1">
+    <rect x="50" y="50" width="1100" height="1500" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+  </g>
+  <g id="rect_2">
+    <rect x="70" y="70" width="1060" height="60" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  </g>
+  <g id="rect_3">
+    <rect x="70" y="150" width="1060" height="400" rx="12" fill="linear-gradient(135deg, #667EEA 0%, #764BA2 100%)" stroke="#333333" stroke-width="1.5" />
+  </g>
+  <g id="text_4">
+  </g>
+  <g id="sphere_5">
+    <circle cx="850" cy="280" r="100" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="850" cy="280" r="100" fill="url(#sphereGrad_sphere_5)" stroke="none" />
+  </g>
+  <g id="rect_6">
+    <rect x="100" y="420" width="180" height="50" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_6)" />
+  </g>
+  <g id="rect_7">
+    <rect x="300" y="420" width="160" height="50" rx="8" fill="transparent" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+  <g id="text_8">
+  </g>
+  <g id="rect_9">
+    <rect x="120" y="620" width="100" height="40" rx="4" fill="#F1F5F9" stroke="#475569" stroke-width="1.5" />
+  </g>
+  <g id="rect_10">
+    <rect x="240" y="620" width="100" height="40" rx="4" fill="#F1F5F9" stroke="#475569" stroke-width="1.5" />
+  </g>
+  <g id="rect_11">
+    <rect x="360" y="620" width="100" height="40" rx="4" fill="#F1F5F9" stroke="#475569" stroke-width="1.5" />
+  </g>
+  <g id="text_12">
+  </g>
+  <g id="rect_13">
+    <rect x="100" y="800" width="240" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow_rect_13)" />
+  </g>
+  <g id="rect_14">
+    <rect x="360" y="800" width="240" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow_rect_14)" />
+  </g>
+  <g id="rect_15">
+    <rect x="100" y="1000" width="240" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow_rect_15)" />
+  </g>
+  <g id="rect_16">
+    <rect x="360" y="1000" width="240" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow_rect_16)" />
+  </g>
+  <g id="text_17">
+  </g>
+  <g id="rect_18">
+    <rect x="650" y="780" width="200" height="140" rx="12" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_18)" />
+  </g>
+  <g id="rect_19">
+    <rect x="870" y="780" width="200" height="140" rx="12" fill="#667EEA" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_19)" />
+  </g>
+  <g id="rect_20">
+    <rect x="650" y="940" width="200" height="140" rx="12" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" filter="url(#shadow_rect_20)" />
+  </g>
+  <g id="rect_21">
+    <rect x="870" y="1040" width="200" height="40" rx="6" fill="transparent" stroke="#4F46E5" stroke-width="1" />
+  </g>
+  <g id="rect_22">
+    <rect x="100" y="1220" width="970" height="100" rx="8" fill="#F8FAFC" stroke="#333333" stroke-width="1.5" />
+  </g>
+  <g id="text_23">
+  </g>
+  <g id="text_24">
+  </g>
+  <g id="text_25">
+  </g>
+  <g id="text_26">
+  </g>
+  <g id="rect_27">
+    <rect x="100" y="1360" width="970" height="100" rx="12" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.5" filter="url(#shadow_rect_27)" />
+  </g>
+  <g id="rect_28">
+    <rect x="480" y="1500" width="150" height="40" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.5" />
+  </g>
+  <text x="600" y="100" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#1E293B"><tspan font-weight="bold">NAVBAR</tspan>
+Logo | Home | Services | Book Now | Admin</text>
+  <text x="100" y="250" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="16" font-weight="bold" fill="#FFFFFF"><tspan font-weight="bold">Ideas that move people.</tspan>
+
+We design, build and grow digital products
+that make a difference.</text>
+  <text x="850" y="280" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#FFFFFF">3D
+Gradient
+Sphere</text>
+  <text x="190" y="445" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="13" font-weight="normal" fill="#FFFFFF">Book Appointment →</text>
+  <text x="380" y="445" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="13" font-weight="normal" fill="#FFFFFF">▶ Watch Showcase</text>
+  <text x="120" y="590" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#64748B">Trusted by leading brands</text>
+  <text x="170" y="640" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#475569">Google</text>
+  <text x="290" y="640" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#475569">Netlify</text>
+  <text x="410" y="640" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#475569">Adobe</text>
+  <text x="100" y="720" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Full-spectrum digital services.</tspan>
+From strategy to launch — we cover everything you need to grow.</text>
+  <text x="220" y="890" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#1E293B">📐
+**Product Design
+&amp; UX/UI**
+
+User research
+Wireframes
+Prototypes
+→</text>
+  <text x="480" y="890" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#1E293B">💻
+**Development
+&amp; Engineering**
+
+Full-stack dev
+API design
+Deployment
+→</text>
+  <text x="220" y="1090" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#1E293B">📊
+**Branding
+&amp; Strategy**
+
+Brand identity
+Market analysis
+Positioning
+→</text>
+  <text x="480" y="1090" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#1E293B">🚀
+**Growth
+Marketing**
+
+SEO/SEM
+Content strategy
+Analytics
+→</text>
+  <text x="650" y="720" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="14" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">Selected projects.</tspan></text>
+  <text x="750" y="850" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#FFFFFF">🖼️
+Orbit
+Brand design
+→</text>
+  <text x="970" y="850" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#FFFFFF">🖼️
+Pulse
+Mobile app
+→</text>
+  <text x="750" y="1010" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#1E293B">🖼️
+Tropion
+Architecture
+→</text>
+  <text x="970" y="1060" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="normal" fill="#4F46E5">View all projects →</text>
+  <text x="150" y="1250" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">150+</tspan>
+Projects completed</text>
+  <text x="350" y="1250" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">98%</tspan>
+Client satisfaction</text>
+  <text x="550" y="1250" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">8+ years</tspan>
+Of experience</text>
+  <text x="750" y="1250" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="11" font-weight="bold" fill="#1E293B"><tspan font-weight="bold">50+</tspan>
+Team members</text>
+  <text x="585" y="1410" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#FFFFFF"><tspan font-weight="bold">Ready to transform your style?</tspan>
+
+Book your appointment today</text>
+  <text x="555" y="1520" text-anchor="middle" dominant-baseline="middle" font-family="Inter" font-size="12" font-weight="normal" fill="#FFFFFF">Get Started →</text>
+</svg>
